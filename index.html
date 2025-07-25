@@ -1,0 +1,80 @@
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Resume</title>
+  <link rel="stylesheet" href="termynal.css" />
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+      background: #424242;
+      flex-direction: column;
+    }
+  </style>
+</head>
+
+<body>
+  <script src="termynal.js"></script>
+  <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+  <script src="https://unpkg.com/typewriter-effect@latest/dist/core.js"></script>
+
+  <div style="padding: 50px;font-family: 'Courier New', Courier, monospace; font-size: 40px;color: white;">
+    I have worked as, <span id="element"></span>
+  </div>
+  <div id="termynal" data-termynal>
+    <span data-ty="input">whoami</span>
+    <span data-ty>Name: Siddharth Jain</span>
+
+    <span data-ty="input">python skills.py</span>
+    <span data-ty="output" style="color: rgb(149, 235, 235);">["Python", "Java", "React", "Node.js", "Bash", "System Administration", "Applied AI", "Purple Teaming"]</span>
+
+    <span data-ty="input">wget sid.experience.me</span>
+    <span data-ty="progress" style="color: #bbbbbb;"></span>
+    <span data-ty="output">3 years as Software and Security Engineer at : </span>
+    <span data-ty="output" data-ty-prompt=">>>"><a href="https://openstream.ai" target="_blank" style="color:rgb(109, 158, 99)">@openstream.ai (present)</a></span>
+    <span data-ty="output" data-ty-prompt=">>>"><a href="https://paytm.com" target="_blank"
+        style="color:rgb(109, 158, 99)">@paytm.com (past)</a></span>
+    </span>
+
+    <span data-ty="input">curl -X GET http://sid.education.me</span>
+    <span data-ty="output" data-ty-prompt="▲"><a href="#" style="color:white" >B.Tech, IT, Manipal University Jaipur(RJ), India</a>
+    <span data-ty="output" data-ty-prompt="▲"><a href="#" style="color:white" >Masters, CS, Stevens Institute of Technology Hoboken(NJ), USA</a>
+
+  </div>
+
+
+  <script>
+    var termynal = new Termynal('#termynal', { startDelay: 200, typeDelay: 16, progressLength: 20 })
+  </script>
+  //  <script>
+  //   var typed = new Typed('#element', {
+  //     strings: ['<i>First</i> sentence.', '&amp; a second sentence.'],
+  //     typeSpeed: 50,
+  //   });
+  // </script>
+  <script>
+    var typewriter = new Typewriter('#element', {
+      loop: true
+    });
+
+    typewriter
+      .pauseFor(2500)
+      .typeString('<b><i>Software Engineer</i></b>')
+      .pauseFor(1000)
+      .deleteAll()
+      .typeString('<b><i>Security Engineer</i></b>')
+      .pauseFor(1000)
+      .deleteAll()
+      .typeString('<b><i>Applied AI Engineer</i></b>')
+      .pauseFor(1000)
+      .deleteAll()
+      .start();
+  </script>
+</body>
+
+</html>
