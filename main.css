@@ -1,0 +1,31 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  background: #424242;
+  flex-direction: column;
+}
+
+.hero-name {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: clamp(2.8rem, 10vw, 6rem);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #9be7ff;
+  text-transform: uppercase;
+  margin: 24px 16px 8px;
+  text-align: center;
+  opacity: 0;
+  transform: translateY(16px) scale(0.98);
+  animation: revealName 1s ease-out forwards;
+  text-shadow: 0 0 24px rgba(155, 231, 255, 0.45);
+}
+
+@keyframes revealName {
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
