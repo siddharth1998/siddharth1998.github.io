@@ -66,13 +66,13 @@ function initTypewriter() {
   if (!el || typeof Typewriter === 'undefined') return;
   new Typewriter(el, { loop: true })
     .pauseFor(2500)
-    .typeString('<b><i>Software Engineer</i></b>')
+    .typeString('<b><i>A Software Engineer</i></b>')
     .pauseFor(1000)
     .deleteAll()
-    .typeString('<b><i>Security Engineer</i></b>')
+    .typeString('<b><i>A Security Engineer</i></b>')
     .pauseFor(1000)
     .deleteAll()
-    .typeString('<b><i>Applied AI Engineer</i></b>')
+    .typeString('<b><i>An Applied AI Engineer</i></b>')
     .pauseFor(1000)
     .deleteAll()
     .start();

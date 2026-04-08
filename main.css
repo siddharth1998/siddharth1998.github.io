@@ -67,15 +67,35 @@ section {
    HERO
    ============================================================= */
 .hero-container {
-  text-align: center;
   padding: 72px 24px 48px;
-  max-width: 900px;
+  max-width: 960px;
   margin: 0 auto;
+}
+
+.hero-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 48px;
+}
+
+.hero-photo {
+  width: 380px;
+  height: 380px;
+  border-radius: 70%;
+  object-fit: cover;
+  border: 3px solid rgba(155, 231, 255, 0.45);
+  box-shadow: 0 0 24px rgba(155, 231, 255, 0.2);
+  flex-shrink: 0;
+}
+
+.hero-text {
+  text-align: left;
 }
 
 .hero-name {
   font-size: clamp(2.8rem, 10vw, 6rem);
-  font-weight: 700;
+  font-weight: 600;
   letter-spacing: 0.08em;
   color: #9be7ff;
   text-transform: uppercase;
@@ -469,8 +489,11 @@ footer nav a:hover { color: #fff; }
 @media (max-width: 480px) {
   .projects-grid  { grid-template-columns: 1fr; }
   .skills-grid    { grid-template-columns: 1fr; }
-  .hero-links     { flex-direction: column; align-items: center; }
+  .hero-links     { flex-direction: column; align-items: flex-start; }
   .contact-links  { flex-direction: column; }
   .hero-container { padding: 48px 16px 36px; }
+  .hero-inner     { flex-direction: column; text-align: center; gap: 24px; }
+  .hero-text      { text-align: center; }
+  .hero-photo     { width: 140px; height: 140px; }
   #site-nav       { gap: 6px 14px; font-size: 10px; padding: 8px 12px; }
 }
