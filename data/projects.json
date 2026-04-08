@@ -1,0 +1,27 @@
+[
+  {
+    "name": "AI Job Hunter",
+    "description": "Automated job search platform using multi-agent systems that finds relevant roles and applies on behalf of users while tracking progress.",
+    "technologies": ["Multi-Agent Systems", "Python", "LLMs", "Automation"]
+  },
+  {
+    "name": "Digital Risk Advisor",
+    "description": "AI system that analyzes video input to assess environmental risk for insurance decision making.",
+    "technologies": ["Computer Vision", "AI", "Python", "Video Analysis"]
+  },
+  {
+    "name": "RAG Inventory Assistant",
+    "description": "LLM-based system that provides inventory recommendations using structured and unstructured data.",
+    "technologies": ["RAG", "LLMs", "Python", "Vector Search"]
+  },
+  {
+    "name": "Interactive Price Alert Bot",
+    "description": "Real-time stock tracking system with user-controlled alerts through messaging platforms.",
+    "technologies": ["Python", "APIs", "Messaging", "Real-time"]
+  },
+  {
+    "name": "IoT Relay Hub",
+    "description": "Distributed system for collecting and distributing IoT data across multiple regions.",
+    "technologies": ["IoT", "Distributed Systems", "Cloud", "Data Pipelines"]
+  }
+]

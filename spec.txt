@@ -1,0 +1,391 @@
+Here is a refined, simplified, and portfolio ready version of your content, structured in three parts as requested.
+
+---
+
+# 1. Career Coach Version (What to keep, remove, and emphasize)
+
+### Keep and Emphasize
+
+* Strong focus on Applied AI and LLM systems
+* Real impact metrics such as cost reduction and efficiency gains
+* Cloud and scalable system experience
+* Security background as a differentiator
+* Multi agent and GraphRAG work as key strengths
+
+### Reduce or Remove
+
+* Overly technical tool listings without context
+* Repetition of monitoring and observability tools
+* Older or less relevant projects compared to AI work
+* Long sentences with too many technologies grouped together
+
+### Add Positioning
+
+You should position yourself as:
+
+**Applied AI Engineer specializing in LLM systems, intelligent automation, and scalable cloud infrastructure**
+
+---
+
+# 2. Writer Version (Polished, clear, high impact content)
+
+## Siddharth Jain
+
+Bridgewater, New Jersey
+[siddharth1998@gmail.com](mailto:siddharth1998@gmail.com) | +1 6502034991
+linkedin.com/in/aceiddharth
+
+---
+
+## About Me
+
+Applied AI Engineer with a strong focus on building intelligent systems using Large Language Models, knowledge graphs, and cloud native infrastructure. Experienced in designing scalable AI solutions that automate complex workflows, improve decision making, and reduce operational costs. Background in cybersecurity adds a strong foundation in building secure and reliable systems.
+
+---
+
+## Education
+
+**Master of Science in Computer Science**
+Stevens Institute of Technology, Hoboken, NJ
+2022 to 2024 | GPA: 3.90
+
+**Bachelor of Technology in Information Technology**
+Manipal University Jaipur, India
+2016 to 2020
+
+---
+
+## Core Skills
+
+**AI and Machine Learning**
+LLM systems, Retrieval Augmented Generation, GraphRAG, NLP, multi agent systems
+
+**Programming**
+Python, JavaScript, Java, Golang
+
+**Web and Backend Development**
+React, Node.js, Flask, Django
+
+**Cloud and Infrastructure**
+Google Cloud Platform, AWS, Azure, Kubernetes, Terraform, Docker
+
+**Data and Databases**
+PostgreSQL, MongoDB, Neo4j, Elasticsearch
+
+**Security and Monitoring**
+Prometheus, Grafana, ELK Stack, ethical hacking tools
+
+---
+
+## Work Experience
+
+### Software Engineer (Applied AI Engineer)
+
+Openstream.ai, New Jersey
+June 2024 to Present
+
+* Designed and built autonomous AI workflows for insurance and healthcare clients, reducing manual effort by 20 percent
+* Developed scalable GenAI microservices on Google Cloud using Vertex AI and event driven architecture
+* Built GraphRAG systems combining knowledge graphs and vector search to improve enterprise level question answering
+* Created data pipelines to process unstructured data and improve LLM accuracy and context
+* Managed infrastructure using Kubernetes and Terraform to ensure reliable and scalable deployments
+* Implemented monitoring systems to track model performance, latency, and system health
+
+---
+
+### Researcher
+
+Openstream.ai, New Jersey
+January 2024 to May 2024
+
+* Built a visual flow based development tool for NLP applications such as translation and summarization
+* Developed speech to text solutions using Azure services
+* Created computer vision models to detect vehicle dashboard symbols using synthetic datasets
+
+---
+
+### Senior Security Engineer
+
+Paytm Fintech
+January 2020 to July 2022
+
+* Led security operations across multiple AWS accounts and managed enterprise security tools
+* Built internal tools for threat intelligence, data protection, and security monitoring
+* Developed dashboards to visualize security posture across cloud systems
+* Reduced cloud and security costs by 10 percent
+* Recognized with Rising Star award
+
+---
+
+## Selected Projects
+
+**AI Job Hunter**
+Automated job search platform using multi agent systems that finds relevant roles and applies on behalf of users while tracking progress
+
+**Digital Risk Advisor**
+AI system that analyzes video input to assess environmental risk for insurance decision making
+
+**RAG Inventory Assistant**
+LLM based system that provides inventory recommendations using structured and unstructured data
+
+**Interactive Price Alert Bot**
+Real time stock tracking system with user controlled alerts through messaging platforms
+
+**IoT Relay Hub**
+Distributed system for collecting and distributing IoT data across multiple regions
+
+---
+
+## Research Publications
+
+* Security Analysis of Web Applications
+* Graphical Applications to NLP
+
+---
+
+# 3. Designer Spec for Developer
+
+## Overall Style
+
+* Clean, modern, minimal
+* Focus on readability and hierarchy
+* Use cards or sections for separation
+
+---
+
+## Sections and Layout
+
+### 1. Hero Section
+
+* Name: Siddharth Jain
+* Title: Applied AI Engineer
+* Short tagline: Building intelligent systems with LLMs and scalable cloud infrastructure
+* Contact links: Email, LinkedIn
+
+---
+
+### 2. About Section
+
+* Short paragraph (3 to 4 lines)
+* Optional: small profile image
+
+---
+
+### 3. Skills Section
+
+Display as categorized tags or grouped cards:
+[Download and add the logos of each stack and emmbed them in correct sizing]
+* AI and Machine Learning
+* Programming
+* Cloud and Infrastructure
+* Databases
+* Security
+
+---
+
+### 4. Experience Section
+
+* Timeline layout (vertical)
+* Each role includes:
+
+  * Title
+  * Company
+  * Duration
+  * 3 to 5 bullet points
+
+---
+
+### 5. Projects Section
+
+* Grid layout (cards)
+* Each card includes:
+
+  * Project name
+  * Short description
+  * Key technologies
+* Optional: link to GitHub or demo
+
+---
+
+### 6. Publications Section
+
+* Simple list format
+
+---
+
+### 7. Contact Section
+
+* Email
+* LinkedIn
+* Optional contact form
+[send mail siddharth1998@gmail.com, cc siddharth.jain.us@gmail.com, aceiddharth.com]
+---
+
+## UX Notes
+
+* Keep content scannable with short paragraphs
+* Use icons for skills and links
+* Add subtle animations for hover effects
+* Ensure mobile responsiveness
+
+---
+
+If you want, I can next turn this into a ready to deploy portfolio website layout or React code.
+
+
+
+I’m checking the current shape of the site so I can answer with a structure that fits your plain HTML setup instead of suggesting a framework you don’t need.
+
+Read [](file:///c%3A/Users/siddh/projects/personal_websites/07-2025/index.html)
+
+Read [](file:///c%3A/Users/siddh/projects/personal_websites/07-2025/main.css)
+
+Read [](file:///c%3A/Users/siddh/projects/personal_websites/07-2025/README.md)
+
+For your current setup, the cleanest structure is:
+
+1. Keep one page shell in index.html
+2. Keep shared styling in main.css
+3. Split each section’s content into separate partial files
+4. Load those partials into placeholders with a small JavaScript file
+
+Why this fits your project:
+- Your site is currently a plain static HTML page in index.html
+- You already separated page-level styling into main.css
+- You do not need React or a build tool just to split content
+
+Recommended structure
+
+- index.html
+  Purpose: overall page layout, section placeholders, script includes
+- main.css
+  Purpose: all shared layout and section styling
+- termynal.css
+  Purpose: third-party terminal styling
+- termynal.js
+  Purpose: terminal behavior
+- content folder
+  Purpose: one HTML file per section
+- main.js
+  Purpose: fetch section files and inject them into the page
+- assets folder
+  Purpose: logos, profile image, icons
+
+A practical folder layout would look like this:
+
+index.html  
+main.css  
+main.js  
+content/hero.html  
+content/about.html  
+content/skills.html  
+content/experience.html  
+content/projects.html  
+content/publications.html  
+content/contact.html  
+assets/
+
+How the page should be organized
+
+In index.html, keep only the page skeleton:
+
+- header placeholder
+- about placeholder
+- skills placeholder
+- experience placeholder
+- projects placeholder
+- publications placeholder
+- contact placeholder
+
+Each section gets its own container with an id:
+- hero
+- about
+- skills
+- experience
+- projects
+- publications
+- contact
+
+Then main.js loads the matching file into each container.
+
+Best rule for deciding file type
+
+Use separate HTML files when:
+- each section has custom markup
+- you want to edit content visually
+- sections have cards, lists, tags, or timelines
+
+Use JSON when:
+- the content is mostly repeated structured data
+- you want to loop over arrays like skills, jobs, projects
+- you prefer keeping data separate from presentation
+
+For your portfolio, I would use a mixed approach:
+
+- Hero and About as HTML partials
+- Experience and Projects as JSON or JS data objects if you expect frequent edits
+- Contact as HTML partial
+
+That gives you readable content files without overengineering.
+
+Recommended option for you
+
+Because this is a simple personal website, I would start with HTML partials first.
+
+Reason:
+- fastest to maintain
+- easiest to understand later
+- no templating complexity
+- works well for one-page portfolios
+
+A good split would be:
+
+- hero.html for name, title, tagline, contact links
+- about.html for summary
+- skills.html for grouped skills/cards
+- experience.html for your timeline
+- projects.html for project cards
+- publications.html for papers
+- contact.html for email/linkedin/footer contact block
+
+
+This matters because browsers often block file-to-file fetch requests.
+
+What changes this would mean in your current code
+
+Right now index.html holds:
+- the hero name
+- the terminal block
+- the mission statement
+- the footer
+
+To modularize it, you would:
+1. Leave only placeholders and shared scripts in index.html
+2. Move each visible content block into its own content file
+3. Add a small loader script
+4. Keep all styles centralized in main.css
+
+One more recommendation
+
+Do not split tiny fragments too aggressively.
+
+Good split:
+- one file per section
+
+Bad split:
+- one file per paragraph, one file per card title, one file per button
+
+That becomes hard to manage quickly.
+
+If you want a scalable portfolio structure, use this rule:
+
+- Layout lives in index.html
+- Styling lives in main.css
+- Section markup lives in content files
+- Reusable data lives in JSON only when repetition justifies it
+- Behavior lives in main.js
+
+If you want, I can next show you either:
+1. the exact file/folder structure I would use for your portfolio
+2. a minimal example of index.html plus main.js that loads section files
+3. a better version using JSON for experience and projects only

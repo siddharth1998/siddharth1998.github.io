@@ -1,108 +1,52 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
 
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Interactive Resume</title>
+  <title>Siddharth Jain &mdash; Applied AI Engineer</title>
   <link rel="stylesheet" href="main.css" />
   <link rel="stylesheet" href="termynal.css" />
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23424242'/><text x='16' y='22' font-size='18' text-anchor='middle' fill='%239be7ff' font-family='monospace'>👨‍💻</text></svg>">
-
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23424242'/><text x='16' y='22' font-size='18' text-anchor='middle' fill='%239be7ff' font-family='monospace'>👨‍💻</text></svg>">
 </head>
 
 <body>
-  <h1 class="hero-name">Siddharth Jain</h1>
+
+  <nav id="site-nav">
+    <a href="#hero">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#publications">Publications</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="hero"></section>
+  <section id="terminal"></section>
+  <section id="about"></section>
+  <section id="skills"></section>
+  <section id="experience"></section>
+  <section id="projects"></section>
+  <section id="publications"></section>
+  <section id="contact"></section>
+
+  <footer>
+    <nav>
+      <a href="#about">About Me</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="mailto:siddharth1998@gmail.com">Contact Me</a>
+    </nav>
+    <div class="footer-copy">
+      &copy; <span id="year"></span> Siddharth Jain. All rights reserved.
+    </div>
+  </footer>
 
   <script src="termynal.js"></script>
   <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
   <script src="https://unpkg.com/typewriter-effect@latest/dist/core.js"></script>
+  <script src="main.js"></script>
 
-  <!-- <div style="padding: 10px;font-family: 'Courier New', Courier, monospace; font-size: 40px;color: white;">
-    <div>
-      <br>A <span id="element"></span>
-    </div>
-  </div> -->
-  
-
-  <div style="margin: 20px;" id="termynal" data-termynal>
-    <span data-ty="input">whoami</span>
-    <span data-ty>Name: Siddharth Jain</span>
-
-    <span data-ty="input">python skills.py</span>
-    <span data-ty="output" style="color: rgb(149, 235, 235);">["Python", "Java", "React", "Node.js", "Bash", "System Administration", "Applied AI","Cloud Computing (GCP, AWS)", "Purple Teaming"]</span>
-
-    <span data-ty="input">wget sid.experience.me</span>
-    <span data-ty="progress" style="color: #bbbbbb;"></span>
-    <span data-ty="output">3 years as Software and Security Engineer at : </span>
-    <span data-ty="output" data-ty-prompt=">>>"><a href="https://openstream.ai" target="_blank" style="color:rgb(109, 158, 99)">@openstream.ai (present)</a></span>
-    <span data-ty="output" data-ty-prompt=">>>"><a href="https://paytm.com" target="_blank"
-        style="color:rgb(109, 158, 99)">@paytm.com (past)</a></span>
-    </span>
-
-    <span data-ty="input">curl -X GET http://sid.education.me</span>
-    <span data-ty="output" data-ty-prompt="▲"><a href="#" style="color:white" >B.Tech, IT, Manipal University Jaipur(RJ), India</a>
-    <span data-ty="output" data-ty-prompt="▲"><a href="#" style="color:white" >Masters, CS, Stevens Institute of Technology Hoboken(NJ), USA</a>
-
-  </div>
-
-  <div style="display: flex; align-items: center; gap: 30px;padding:10px">
-    <div style="padding: 50px; font-family: 'Courier New', Courier, monospace; font-size: 20px; color: white;">
-<div>
-  <h2 style="color: #9be7ff; margin-bottom: 15px;">Mission Statement</h2>
-  <p style="color: #e0e0e0; line-height: 1.6; margin: 8px 0;">
-    Passionate about solving complex problems through clean, scalable code and innovative thinking.
-  </p>
-  <p style="color: #e0e0e0; line-height: 1.6; margin: 8px 0;">
-    I build secure, performant systems that make a real impact-whether it's at 3 AM or during a sprint deadline.
-  </p>
-  <p style="color: #b0bec5; line-height: 1.6; margin: 8px 0; font-style: italic;">
-    Constantly learning, always shipping.
-  </p>
-</div>
-</div>
-    <div style="height: 60%; width: 90%; padding:50px; max-height: 300px;max-width: 300px;">
-      <div class="tenor-gif-embed" data-postid="1747207714643625346" data-share-method="host" data-aspect-ratio="1.79104" data-width="100%">
-        <a href="https://tenor.com/view/ngoding-mulu-gif-1747207714643625346">Ngoding Mulu GIF</a>from <a href="https://tenor.com/search/ngoding+mulu-gifs">Ngoding Mulu GIFs</a>
-      </div>
-      <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
-    </div>
-  </div>
-
-  <script>
-    var termynal = new Termynal('#termynal', { startDelay: 200, typeDelay: 16, progressLength: 20 })
-  </script>
-
-  <script>
-    var typewriter = new Typewriter('#element', {
-      loop: true
-    });
-
-    typewriter
-      .pauseFor(2500)
-      .typeString('<b><i>Software Engineer</i></b>')
-      .pauseFor(1000)
-      .deleteAll()
-      .typeString('<b><i>Security Engineer</i></b>')
-      .pauseFor(1000)
-      .deleteAll()
-      .typeString('<b><i>Applied AI Engineer</i></b>')
-      .pauseFor(1000)
-      .deleteAll()
-      .start();
-  </script>
 </body>
-<footer style="width: 100%; background: #333; color: #fff; padding: 20px 0; text-align: center; font-family: 'Courier New', Courier, monospace; font-size: 18px; margin-top: 40px;">
-  <nav style="display: flex; justify-content: center; gap: 40px;">
-    <a href="#about" style="color: #9be7ff; text-decoration: none;">About Me</a>
-    <a href="#projects" style="color: #9be7ff; text-decoration: none;">Projects</a>
-    <a href="mailto:sid@example.com" style="color: #9be7ff; text-decoration: none;">Contact Me</a>
-  </nav>
-<!-- TODO fill this  -->
-  <div style="margin-top: 10px; font-size: 14px; color: #bbb;">
-    &copy; <span id="year"></span> Siddharth Jain. All rights reserved.
-    <script>
-      document.getElementById('year').textContent = new Date().getFullYear();
-    </script>
-  </div>
-</footer>
 </html>

@@ -1,0 +1,26 @@
+[
+  {
+    "label": "AI & Machine Learning",
+    "items": ["LLM Systems", "Retrieval Augmented Generation", "GraphRAG", "NLP", "Multi-Agent Systems"]
+  },
+  {
+    "label": "Programming",
+    "items": ["Python", "JavaScript", "Java", "Golang"]
+  },
+  {
+    "label": "Web & Backend Development",
+    "items": ["React", "Node.js", "Flask", "Django"]
+  },
+  {
+    "label": "Cloud & Infrastructure",
+    "items": ["Google Cloud Platform", "AWS", "Azure", "Kubernetes", "Terraform", "Docker"]
+  },
+  {
+    "label": "Data & Databases",
+    "items": ["PostgreSQL", "MongoDB", "Neo4j", "Elasticsearch"]
+  },
+  {
+    "label": "Security & Monitoring",
+    "items": ["Prometheus", "Grafana", "ELK Stack", "Ethical Hacking Tools"]
+  }
+]

@@ -1,0 +1,40 @@
+[
+  {
+    "title": "Software Engineer (Applied AI Engineer)",
+    "company": "Openstream.ai",
+    "location": "New Jersey",
+    "dates": "June 2024 — Present",
+    "bullets": [
+      "Designed and built autonomous AI workflows for insurance and healthcare clients, reducing manual effort by 20%",
+      "Developed scalable GenAI microservices on Google Cloud using Vertex AI and event-driven architecture",
+      "Built GraphRAG systems combining knowledge graphs and vector search to improve enterprise-level question answering",
+      "Created data pipelines to process unstructured data and improve LLM accuracy and context",
+      "Managed infrastructure using Kubernetes and Terraform to ensure reliable and scalable deployments",
+      "Implemented monitoring systems to track model performance, latency, and system health"
+    ]
+  },
+  {
+    "title": "Researcher",
+    "company": "Openstream.ai",
+    "location": "New Jersey",
+    "dates": "January 2024 — May 2024",
+    "bullets": [
+      "Built a visual flow-based development tool for NLP applications such as translation and summarization",
+      "Developed speech-to-text solutions using Azure services",
+      "Created computer vision models to detect vehicle dashboard symbols using synthetic datasets"
+    ]
+  },
+  {
+    "title": "Senior Security Engineer",
+    "company": "Paytm Fintech",
+    "location": "India",
+    "dates": "January 2020 — July 2022",
+    "bullets": [
+      "Led security operations across multiple AWS accounts and managed enterprise security tools",
+      "Built internal tools for threat intelligence, data protection, and security monitoring",
+      "Developed dashboards to visualize security posture across cloud systems",
+      "Reduced cloud and security costs by 10%",
+      "Recognized with Rising Star award"
+    ]
+  }
+]

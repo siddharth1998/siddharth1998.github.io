@@ -1,0 +1,118 @@
+I'll read all current files in parallel to fully understand what exists before drafting the plan.   
+
+Read [](file:///c%3A/Users/siddh/projects/personal_websites/07-2025/index.html)
+
+Read [](file:///c%3A/Users/siddh/projects/personal_websites/07-2025/main.css)
+
+Read [](file:///c%3A/Users/siddh/projects/personal_websites/07-2025/termynal.css#1-1), lines 1 to 100
+
+Good — I have a complete picture of what exists and what spec.txt calls for. Let me write the plan now. 
+
+Created memory file [](file:///c%3A/Users/siddh/AppData/Roaming/Code/User/workspaceStorage/6152b1ac38e161389e0a70b150bd6207/GitHub.copilot-chat/memory-tool/memories/NTkwNGY3M2EtYmEzNC00OWMyLWI1ZjctMTRjNGI3OWQxMzkz/plan.md)
+
+Here is the full implementation plan:
+
+---
+
+## Plan: Modularize Portfolio Website from spec.txt
+
+Turn the current single-file index.html into a clean, multi-file portfolio with one HTML partial per section, JSON data files for structured content, and a central main.js loader — all keeping the existing terminal as a signature feature. No framework, no build tool.
+
+---
+
+## Target File Tree
+
+```
+index.html              shell: placeholders + nav + script imports
+main.css                all styles (global + per-section)
+main.js                 section loader + JSON card renderers
+termynal.css / .js      unchanged
+spec.txt                reference, not modified
+
+sections/
+  hero.html             name, typewriter, tagline, contact links
+  terminal.html         existing termynal block with updated spec content
+  about.html            About Me paragraph from spec
+  skills.html           categorized tag cards (6 categories)
+  experience.html       timeline skeleton → rendered from experience.json
+  projects.html         grid skeleton → rendered from projects.json
+  publications.html     simple bullet list
+  contact.html          mailto form + LinkedIn
+
+data/
+  experience.json       3 roles: Openstream SWE, Researcher, Paytm
+  projects.json         5 projects
+  skills.json           6 skill categories
+
+assets/                 empty, ready for logos later
+```
+
+---
+
+## Phase 1 — Scaffold *(all parallel)*
+1. Create `sections/`, `data/`, `assets/` folders
+2. Gut index.html — replace body with `<section id="X">` placeholders for all 8 sections, update nav to link all of them, load `main.js` as a module
+3. Create `main.js` skeleton with `loadSection(id, file)` using `fetch()` → `innerHTML`, and a boot function that fires each section in order, then re-inits termynal and typewriter
+
+## Phase 2 — Data Files *(parallel with Phase 1)*
+4. `data/experience.json` — 3 entries with `{ title, company, location, dates, bullets[] }`
+5. `data/projects.json` — 5 entries with `{ name, description, technologies[] }`
+6. `data/skills.json` — 6 categories with `{ label, items[] }`
+
+## Phase 3 — Section Partials *(all parallel)*
+7. `sections/hero.html` — `.hero-name`, "Applied AI Engineer" subtitle, tagline from spec, email + LinkedIn icon links
+8. `sections/terminal.html` — existing termynal block with skills and experience updated to match spec
+9. `sections/about.html` — verbatim About Me paragraph from spec
+10. `sections/skills.html` — `.skill-category` cards with tag pills, inline HTML
+11. `sections/experience.html` — empty container; `main.js` injects cards from experience.json
+12. `sections/projects.html` — empty container; `main.js` injects grid cards from projects.json
+13. `sections/publications.html` — 2 paper bullet entries
+14. `sections/contact.html` — mailto `siddharth1998@gmail.com?cc=siddharth.jain.us@gmail.com`, LinkedIn, optional `<form action="mailto:…">` for contact form
+
+## Phase 4 — Styling in main.css *(depends on Phase 3)*
+15. Section-level layout — full-width sections, centered max-width container, consistent padding
+16. Skills card + tag pill styles
+17. Timeline layout for experience — vertical connector line + `.role-card` per job
+18. Project grid — CSS grid 3 cols → 1 col on mobile, `.project-card` with hover lift
+19. Responsive breakpoints at 768px and 480px
+20. Hover animations — card lift + `#9be7ff` border glow (consistent with existing accent)
+
+## Phase 5 — Wiring *(depends on 1–4)*
+21. `main.js` renders experience cards into `#experience` after section loads
+22. `main.js` renders project cards into `#projects` after section loads
+23. Re-init termynal after `sections/terminal.html` loads (currently inline, must move to `main.js`)
+24. Fix footer: real email + LinkedIn, remove `<!-- TODO -->`
+25. Fix pre-existing warnings: `lang="en"` on `<html>`, `rel="noopener noreferrer"` on external links
+
+---
+
+## Relevant Files
+- index.html — strip body, add placeholders, fix `<html lang>`, wire nav
+- main.css — add all section styles, keep existing body + `.hero-name`
+- `main.js` — new file: loader + card renderers
+- termynal.js / termynal.css — untouched
+- spec.txt — source of truth for all content
+
+---
+
+## Verification
+2. Terminal animation plays (termynal re-init fires after terminal section injects)
+3. Typewriter cycles through 3 role titles
+4. Nav anchor links scroll to correct sections
+5. Experience and project cards match spec.txt exactly
+6. Mobile at 375px: single column, no horizontal overflow
+7. Contact link create a small form with Name, email address, content, with send button
+
+---
+
+## Decisions
+- **Keep termynal** as a separate signature section between hero and about — not replaced
+- **`fetch()` loading** → requires Live Server; file:// won't work
+- **Data-driven**: experience, projects via JSON; **HTML partials**: hero, about, skills, publications, contact
+- Skills section: inline HTML (simpler than JSON for a static tag list)
+- Contact: `mailto:` form, no backend needed
+- **Out of scope**: tech logo images in `assets/`, GitHub/demo links on project cards, dark/light mode
+
+---
+
+Ready to implement? Say "go" and I'll execute all phases.
