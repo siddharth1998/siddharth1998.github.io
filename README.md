@@ -1,6 +1,6 @@
 # Portfolio — Siddharth Jain
 
-Personal portfolio website for **Siddharth Jain**, an Applied AI Engineer specializing in LLM systems, intelligent automation, and scalable cloud infrastructure.
+Personal portfolio website for **Siddharth Jain**, an easy to maintain website.
 
 **Live site:** [siddharth1998.github.io](https://siddharth1998.github.io)
 **Source repo:** [github.com/siddharth1998/portfolio](https://github.com/siddharth1998/portfolio)
@@ -65,20 +65,6 @@ python -m http.server 8047
 # Deploy to prod
 git push prod main
 ```
-
----
-
-## Git Setup
-
-| Remote   | URL                                           | Purpose              |
-|----------|-----------------------------------------------|----------------------|
-| `origin` | github.com/siddharth1998/portfolio            | Source / development |
-| `prod`   | github.com/siddharth1998/siddharth1998.github.io | GitHub Pages (live)  |
-
-| Branch      | Purpose                        |
-|-------------|--------------------------------|
-| `main`      | Stable branch, deploys to prod |
-| `minimalist`| Active development branch      |
 
 ---
 
